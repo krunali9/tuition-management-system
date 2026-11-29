@@ -9,7 +9,7 @@ import Dashboard from './pages/Dashboard';
 import Students from './pages/Students';
 import Fees from './pages/Fees';
 import About from './pages/About';
-import Attendance from './pages/attendence';
+import Attendance from './pages/Attendance';
 
 const initialStudents = [
   { id: 1, name: 'Aarav Sharma', className: 'Class 5', phone: '9876543210', fee: 500, paid: true },
